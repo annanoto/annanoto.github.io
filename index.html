@@ -394,7 +394,7 @@ footer p{font-size:13px;color:var(--ink3)}
             <p class="acc-subtitle">Electronics, embedded systems, software, and CAD-driven fabrication</p>
           </div>
         </div>
-        <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">7 projects</span><span class="acc-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div>
+        <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">8 projects</span><span class="acc-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div>
       </div>
       <div class="acc-body">
         <div class="projects-grid">
@@ -444,8 +444,9 @@ footer p{font-size:13px;color:var(--ink3)}
               <span class="tool">JavaScript</span><span class="tool">HTML/CSS</span><span class="tool">Queueing theory</span><span class="tool">Factory physics</span><span class="tool">G/G/m model</span><span class="tool">Little's Law</span><span class="tool">Payback analysis</span><span class="tool">Unit testing</span><span class="tool">GitHub Pages</span>
             </div>
             <div class="pcard-media"><p class="pcard-media-title">Screenshots &amp; slides</p><div class="pcard-images">
-              <div class="pcard-thumb"><img src="Screenshot 2026-12-13 225436.png" alt="Scenarios tab comparing no change, adding a stepper, and cutting rework"></div>
-              <div class="pcard-thumb"><img src="Screenshot 2026-12-13 225714.png" alt="How the tool works: data and costs flow through capacity, financial, and scenario modules"></div>
+              <div class="pcard-thumb"><img src="lithography_tool_scenarios.jpg" alt="Scenarios tab comparing no change, adding a stepper, and cutting rework"></div>
+              <div class="pcard-thumb"><img src="lithography_how_it_works.jpg" alt="How the tool works: data and costs flow through capacity, financial, and scenario modules"></div>
+              <div class="pcard-thumb"><img src="lithography_demo_results.jpg" alt="Demo results: utilization, payback by scenario, and the effect of variability"></div>
             </div></div>
             <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
               <a class="pcard-doclink" href="https://annanoto.github.io/LithographyQueueTool/" target="_blank"><span class="pcard-doclink-icon">&#x2197;</span>Live tool<span class="pcard-doclink-label">Link</span></a>
@@ -573,6 +574,35 @@ footer p{font-size:13px;color:var(--ink3)}
               <a class="pcard-doclink" href="https://docs.google.com/document/d/1C01O0lgsRXaik84MGN5pMxybARDFz4kiSekOqxAmYBk/edit?usp=sharing" target="_blank"><span class="pcard-doclink-icon">&#x2261;</span>Final report<span class="pcard-doclink-label">PDF</span></a>
               <a class="pcard-doclink" href="https://github.com/LocNguyen1703/COMP177_finalproject" target="_blank"><span class="pcard-doclink-icon">&#123;&#125;</span>Source code<span class="pcard-doclink-label">GitHub</span></a>
             </div></div>
+          </div>
+ 
+          <!-- DC GEARMOTOR MODELING & CONTROL (ME 5245) -->
+          <div class="pcard pcard-wide" id="proj-mechatronics">
+            <div>
+              <div class="pcard-img"><img src="mechatronics_hardware.jpg" alt="The motor control hardware: an Arduino, breadboard, H-bridge, potentiometer, and battery pack"></div>
+              <div class="pcard-media"><p class="pcard-media-title">Results &amp; plots</p><div class="pcard-images">
+                <div class="pcard-thumb"><img src="mechatronics_sim_vs_hardware.jpg" alt="Hardware vs. Simscape speed response at 20%, 60%, and 100% duty cycle"></div>
+                <div class="pcard-thumb"><img src="mechatronics_step_test.jpg" alt="Position step test: hardware vs. calibrated Simscape model, with the difference between them"></div>
+                <div class="pcard-thumb"><img src="mechatronics_fft_filter.jpg" alt="FFT of measured speed before and after low-pass filtering"></div>
+                <div class="pcard-thumb"><img src="mechatronics_pid_step.jpg" alt="PID position step test running on the hardware"></div>
+              </div></div>
+            </div>
+            <div>
+              <div>
+                <div class="pcard-badges"><span class="badge badge-eng">Engineering</span></div>
+                <div class="pcard-top"><div>
+                  <p class="pcard-title">DC Gearmotor Modeling &amp; Control</p>
+                  <p class="pcard-sub">ME 5245 Mechatronics &middot; Fall 2026 &middot; Team of 2</p>
+                </div></div>
+              </div>
+              <p class="pcard-desc">Modeled, tested, and controlled a DC gearmotor with an encoder and potentiometer, using an Arduino, an H-bridge, and Simulink and Simscape, for ME 5245 (Mechatronics) with a partner, Ryan Matheson. In Part B we ran open-loop hardware step tests at several duty cycles to measure the motor's DC gain (0.73 rad/s per volt) and time constant (0.096 s), then compared them with a Simscape model that turned out to run about twice as fast. In Part C, I calibrated that model against the hardware, which cut the RMS gap between simulated and measured step responses from 0.427 rad to 0.033 rad, and designed a proportional position controller that tracked the potentiometer in both directions. For the bonus, we analyzed encoder noise with FFTs, built a low-pass filter that reduced speed ripple by 17 to 25 dB, and designed a PID controller in simulation that met every step-response target. Run on the hardware without retuning, it cut the steady-state error caused by friction by up to 16 times.</p>
+              <div class="pcard-tools">
+                <span class="tool">Arduino</span><span class="tool">Simulink</span><span class="tool">Simscape</span><span class="tool">MATLAB</span><span class="tool">PID control</span><span class="tool">PWM</span><span class="tool">H-bridge</span><span class="tool">Encoder</span><span class="tool">System identification</span><span class="tool">FFT &amp; filtering</span>
+              </div>
+              <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks" style="grid-template-columns:minmax(0,1fr)">
+                <a class="pcard-doclink" href="ME5245_Mechatronics_Project_Report.pdf" target="_blank"><span class="pcard-doclink-icon">&#x2261;</span>Full project report (Parts A to C and bonus)<span class="pcard-doclink-label">PDF</span></a>
+              </div></div>
+            </div>
           </div>
  
         </div>
