@@ -4,14 +4,14 @@
   <link rel="icon" type="image/png" href="/favicon.png">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anna Noto &mdash; Engineer &amp; Maker</title>
+<title>Anna Noto | Engineer &amp; Maker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   --bg:#f4f1ea;--bg2:#edeae1;--bg3:#e5e1d6;
-  --ink:#1a1814;--ink2:#47443c;--ink3:#8c8980;
+  --ink:#1a1814;--ink2:#47443c;--ink3:#6f6c63;
   --teal:#0f6e56;--teal2:#1d9e75;--teal3:#e1f5ee;
   --amber:#854f0b;--amber2:#faeeda;
   --coral:#993c1d;--coral2:#faece7;
@@ -26,26 +26,21 @@ a{color:inherit;text-decoration:none}
 img{display:block;width:100%;height:100%;object-fit:cover}
 nav{position:sticky;top:0;z-index:200;background:rgba(244,241,234,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;padding:0 3rem;height:58px;}
 .logo{font-family:var(--serif);font-size:20px;color:var(--ink);letter-spacing:-0.01em}
-.logo em{font-style:italic;color:var(--teal)}
+.hl{color:var(--teal)}
 .nav-r{display:flex;align-items:center;gap:2rem}
 .nav-links{display:flex;gap:2rem;list-style:none}
-.nav-links a{font-family:var(--mono);font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink3);transition:color .15s}
+.nav-links a{font-size:14px;color:var(--ink3);transition:color .15s}
 .nav-links a:hover{color:var(--teal)}
 /* HERO */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100vh - 58px);max-width:1400px;margin:0 auto;}
 .hero-left{padding:5rem 4rem;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--rule);}
 .hero-kicker{display:flex;align-items:center;gap:10px;margin-bottom:2rem;}
-.hero-kicker span{font-family:var(--mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal)}
-.kicker-dot{width:6px;height:6px;border-radius:50%;background:var(--teal2);flex-shrink:0}
+.hero-kicker span{font-size:15px;font-weight:500;color:var(--teal)}
+
 .hero h1{font-family:var(--serif);font-size:clamp(3.2rem,5vw,5.5rem);line-height:1.0;letter-spacing:-0.025em;margin-bottom:2rem;}
-.hero h1 em{font-style:italic;color:var(--teal)}
 .hero-desc{font-size:1.05rem;color:var(--ink2);line-height:1.8;max-width:460px;margin-bottom:2.5rem}
-.hero-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:3rem}
-.pill{font-family:var(--mono);font-size:10px;letter-spacing:0.06em;padding:5px 12px;border-radius:20px;border:1px solid var(--rule);background:var(--bg2);color:var(--ink2);}
-.pill.teal{background:var(--teal3);border-color:#9fe1cb;color:#085041}
-.pill-break{flex-basis:100%;height:0;margin-top:-8px}
 .hero-btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:var(--r);font-family:var(--mono);font-size:11px;letter-spacing:0.08em;text-transform:uppercase;transition:all .18s;border:1.5px solid transparent;cursor:pointer;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:var(--r);font-size:14px;font-weight:500;letter-spacing:0.01em;transition:all .18s;border:1.5px solid transparent;cursor:pointer;}
 .btn-dark{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn-dark:hover{background:var(--teal);border-color:var(--teal)}
 .btn-line{background:transparent;color:var(--ink);border-color:var(--rule)}
@@ -57,7 +52,7 @@ nav{position:sticky;top:0;z-index:200;background:rgba(244,241,234,0.95);backdrop
 .hg{background:var(--bg3);overflow:hidden;position:relative;cursor:pointer}
 .hg:hover .hg-overlay{opacity:1}
 .hg-overlay{position:absolute;inset:0;background:rgba(26,24,20,0.72);display:flex;flex-direction:column;justify-content:flex-end;padding:14px;opacity:0;transition:opacity .2s;}
-.hg-label{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(244,241,234,0.9)}
+.hg-label{font-size:12px;color:rgba(244,241,234,0.9)}
 .hg-name{font-family:var(--serif);font-size:14px;color:#f4f1ea;line-height:1.2;margin-top:3px}
 .hg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;}
 .hg span.placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;letter-spacing:0.06em;color:var(--ink3);text-transform:uppercase;padding:12px;text-align:center;line-height:1.5;}
@@ -74,9 +69,8 @@ nav{position:sticky;top:0;z-index:200;background:rgba(244,241,234,0.95);backdrop
 .section{max-width:1400px;margin:0 auto;padding:6rem 3rem}
 .full-rule{border:none;border-top:1px solid var(--rule);max-width:100%}
 .s-head{display:flex;align-items:baseline;gap:1.5rem;margin-bottom:4rem}
-.s-num{font-family:var(--mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink3);white-space:nowrap}
+.s-num{font-size:14px;color:var(--ink3);white-space:nowrap}
 .s-title{font-family:var(--serif);font-size:2.6rem;color:var(--ink);letter-spacing:-0.02em;line-height:1}
-.s-title em{font-style:italic;color:var(--teal)}
 .s-line{flex:1;height:1px;background:var(--rule)}
 /* ACCORDION */
 .accordion{display:flex;flex-direction:column;gap:2px;background:var(--rule);}
@@ -85,11 +79,13 @@ nav{position:sticky;top:0;z-index:200;background:rgba(244,241,234,0.95);backdrop
 .acc-header:hover{background:var(--bg2)}
 .acc-item.open .acc-header{background:var(--bg2);border-bottom-color:var(--rule)}
 .acc-header-left{display:flex;align-items:center;gap:1rem;}
-.acc-emoji{font-size:1.4rem;line-height:1}
+.acc-icon{display:flex;flex-shrink:0;color:var(--teal)}
+.acc-icon svg{width:26px;height:26px}
 .acc-title{font-family:var(--serif);font-size:1.5rem;color:var(--ink);letter-spacing:-0.01em;line-height:1.2}
-.acc-subtitle{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink3);margin-top:3px}
-.acc-count{font-family:var(--mono);font-size:10px;letter-spacing:0.06em;color:var(--ink3);background:var(--bg3);padding:3px 10px;border-radius:20px;border:1px solid var(--rule);}
-.acc-chevron{font-size:22px;color:var(--ink);font-weight:bold;transition:transform .25s;flex-shrink:0;}
+.acc-subtitle{font-size:13.5px;color:var(--ink3);margin-top:3px}
+.acc-count{font-size:14px;color:var(--ink3);white-space:nowrap;padding-right:1rem;border-right:1px solid var(--rule);line-height:1.2}
+.acc-chevron{display:flex;color:var(--ink);transition:transform .25s;flex-shrink:0;}
+.acc-chevron svg{width:20px;height:20px}
 .acc-item.open .acc-chevron{transform:rotate(180deg)}
 .acc-body{display:none;padding:2px 0 0;}
 .acc-item.open .acc-body{display:block}
@@ -98,6 +94,9 @@ nav{position:sticky;top:0;z-index:200;background:rgba(244,241,234,0.95);backdrop
 .projects-grid-2col{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--rule);}
 .pcard{background:var(--bg);padding:2rem;display:flex;flex-direction:column;gap:1rem;transition:background .2s;cursor:default;}
 .pcard:hover{background:#f0ece2}
+.pcard-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 3rem;align-items:start}
+.pcard-wide>div{display:flex;flex-direction:column;gap:1rem;min-width:0}
+.pcard-wide .pcard-doclinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .pcard-img{width:100%;aspect-ratio:4/3;background:var(--bg3);overflow:hidden;position:relative;margin-bottom:0.25rem;flex-shrink:0;}
 .pcard-img img{width:100%;height:100%;object-fit:cover;object-position:center center;cursor:zoom-in;}
 .pcard-img span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;letter-spacing:0.06em;color:var(--ink3);text-transform:uppercase;padding:1rem;text-align:center;line-height:1.6;}
@@ -106,27 +105,55 @@ nav{position:sticky;top:0;z-index:200;background:rgba(244,241,234,0.95);backdrop
 .pcard-thumb span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:9px;color:var(--ink3);text-align:center;padding:4px;line-height:1.4}
 .pcard-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
 .pcard-badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:0.25rem}
-.badge{font-family:var(--mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;padding:3px 9px;border-radius:3px;}
+.badge{font-size:11.5px;font-weight:500;padding:3px 10px;border-radius:3px;}
 .badge-eng{background:var(--teal3);color:#085041}
 .badge-make{background:var(--amber2);color:#412402}
 .badge-art{background:var(--coral2);color:#4a1b0c}
 .badge-pm{background:var(--purple2);color:#2e1a4e}
+.badge-mfg{background:#e3e9f2;color:#1f3350}
 .pcard-title{font-family:var(--serif);font-size:1.2rem;color:var(--ink);line-height:1.25;letter-spacing:-0.01em}
-.pcard-sub{font-family:var(--mono);font-size:10px;letter-spacing:0.06em;text-transform:uppercase;color:var(--teal);margin-top:2px}
+.pcard-sub{font-size:13px;color:var(--teal);margin-top:3px}
 .pcard-desc{font-size:0.875rem;color:var(--ink2);line-height:1.7;}
 .pcard-tools{display:flex;flex-wrap:wrap;gap:5px;padding-top:0.75rem;border-top:1px solid var(--rule);margin-top:auto;}
 .pcard-media:first-of-type{margin-top:auto;}
-.tool{font-family:var(--mono);font-size:9px;padding:2px 8px;border-radius:2px;background:var(--bg2);color:var(--ink3);border:1px solid var(--rule);letter-spacing:0.04em;}
+.tool{font-family:var(--mono);font-size:10.5px;padding:2px 8px;border-radius:2px;background:var(--bg2);color:var(--ink3);border:1px solid var(--rule);}
 .pcard-media{margin-top:0.75rem;display:flex;flex-direction:column;gap:0.5rem}
-.pcard-media-title{font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink3);padding-bottom:0.4rem;border-bottom:1px solid var(--rule)}
+.pcard-media-title{font-size:13px;font-weight:500;color:var(--ink2);padding-bottom:0.4rem;border-bottom:1px solid var(--rule)}
 .pcard-images{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:4px;margin-top:0.4rem}
 .pcard-doclinks{display:flex;flex-direction:column;gap:4px;margin-top:0.4rem}
 .pcard-doclink{display:flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid var(--rule);border-radius:var(--r);background:var(--bg2);font-size:0.8rem;color:var(--ink2);transition:border-color .15s,background .15s;}
 .pcard-doclink:hover{border-color:var(--teal);background:var(--teal3);color:var(--teal)}
 .pcard-doclink-icon{font-size:14px;flex-shrink:0;color:var(--ink3)}
 .pcard-doclink:hover .pcard-doclink-icon{color:var(--teal)}
-.pcard-doclink-label{font-family:var(--mono);font-size:9px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink3);margin-left:auto;flex-shrink:0}
+.pcard-doclink-label{font-size:12px;color:var(--ink3);margin-left:auto;flex-shrink:0}
 .pcard-doclink:hover .pcard-doclink-label{color:var(--teal)}
+/* FEATURED CAROUSEL */
+.featured{padding-top:4rem;padding-bottom:4rem}
+.carousel{border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;background:var(--bg)}
+.car-viewport{overflow:hidden}
+.car-track{display:flex;transition:transform .5s cubic-bezier(.4,0,.2,1)}
+.car-slide{flex:0 0 100%;min-width:0;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);cursor:pointer;color:inherit}
+.car-img{aspect-ratio:16/10;background:var(--bg3);overflow:hidden}
+.car-img img{width:100%;height:100%;object-fit:cover;object-position:center center;transition:transform .5s}
+.car-slide:hover .car-img img{transform:scale(1.03)}
+.car-text{padding:3rem;display:flex;flex-direction:column;justify-content:center;gap:1rem;background:var(--bg2);border-left:1px solid var(--rule)}
+.car-title{font-family:var(--serif);font-size:2rem;line-height:1.15;letter-spacing:-0.02em;color:var(--ink)}
+.car-desc{font-size:0.95rem;color:var(--ink2);line-height:1.75}
+.car-link{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--teal);margin-top:0.5rem}
+.car-link svg{width:16px;height:16px;transition:transform .15s}
+.car-slide:hover .car-link svg{transform:translateX(4px)}
+.car-controls{display:flex;align-items:center;justify-content:space-between;padding:0.9rem 1.5rem;border-top:1px solid var(--rule)}
+.car-dots{display:flex;gap:6px}
+.car-dot{position:relative;width:32px;height:16px;padding:0;border:0;background:none;cursor:pointer}
+.car-dot::before{content:'';position:absolute;left:0;right:0;top:6px;height:4px;border-radius:2px;background:var(--rule);transition:background .2s}
+.car-dot.active::before{background:var(--teal)}
+.car-arrows{display:flex;gap:8px}
+.car-arrow{width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--rule);border-radius:var(--r);background:transparent;color:var(--ink);cursor:pointer;transition:border-color .15s,color .15s}
+.car-arrow:hover{border-color:var(--teal);color:var(--teal)}
+.car-arrow svg{width:18px;height:18px}
+.car-slide:focus-visible,.car-arrow:focus-visible,.car-dot:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.pcard.flash{animation:cardflash 1.8s ease}
+@keyframes cardflash{0%,45%{box-shadow:inset 0 0 0 2px var(--teal);background:var(--teal3)}100%{box-shadow:inset 0 0 0 2px transparent;background:var(--bg)}}
 /* LIGHTBOX */
 .lightbox{display:none;position:fixed;inset:0;z-index:1000;background:rgba(26,24,20,0.92);align-items:center;justify-content:center;flex-direction:column;gap:1.5rem;padding:2rem;}
 .lightbox.active{display:flex}
@@ -136,40 +163,38 @@ nav{position:sticky;top:0;z-index:200;background:rgba(244,241,234,0.95);backdrop
 .lightbox-prev,.lightbox-next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(244,241,234,0.15);border:1px solid rgba(244,241,234,0.3);color:#f4f1ea;font-size:20px;width:44px;height:44px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .15s;}
 .lightbox-prev{left:1.5rem}.lightbox-next{right:1.5rem}
 .lightbox-prev:hover,.lightbox-next:hover{background:rgba(244,241,234,0.3)}
-.lightbox-caption{font-family:var(--mono);font-size:16px;color:rgba(255,255,255,0.95);letter-spacing:0.04em;white-space:normal;text-align:center;max-width:70vw;background:rgba(26,24,20,0.75);padding:10px 22px;border-radius:999px;line-height:1.4;}
+.lightbox-caption{font-size:16px;color:rgba(255,255,255,0.95);letter-spacing:0.01em;white-space:normal;text-align:center;max-width:70vw;background:rgba(26,24,20,0.75);padding:10px 22px;border-radius:999px;line-height:1.4;}
 /* ABOUT */
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--rule);border-radius:var(--r)}
 .about-left{padding:3.5rem;border-right:1px solid var(--rule)}
 .about-right{padding:3.5rem;background:var(--bg2)}
 .about-pull{font-family:var(--serif);font-size:2rem;line-height:1.2;letter-spacing:-0.02em;color:var(--ink);margin-bottom:1.5rem}
-.about-pull em{font-style:italic;color:var(--teal)}
 .about-body p{font-size:0.95rem;color:var(--ink2);line-height:1.8;margin-bottom:1rem}
 .about-body p:last-child{margin-bottom:0}
 .sidebar-block{margin-bottom:2rem}.sidebar-block:last-child{margin-bottom:0}
-.sbl{font-family:var(--mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink3);margin-bottom:0.6rem;padding-bottom:0.5rem;border-bottom:1px solid var(--rule)}
+.sbl{font-size:13px;font-weight:500;color:var(--ink);margin-bottom:0.6rem;padding-bottom:0.5rem;border-bottom:1px solid var(--rule)}
 .sbl-list{list-style:none;display:flex;flex-direction:column;gap:0.3rem}
 .sbl-list li{font-size:0.875rem;color:var(--ink2);padding-left:1rem;position:relative;line-height:1.5}
 .sbl-list li::before{content:'\00B7';position:absolute;left:0;color:var(--teal2)}
 .testimonials{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--rule)}
 .tcard{background:var(--ink);padding:2.5rem}
 .tcard-text{font-family:var(--serif);font-style:italic;font-size:1.1rem;line-height:1.65;color:rgba(244,241,234,0.88);margin-bottom:1.5rem;}
-.tcard-author{font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal2)}
+.tcard-author{font-size:13px;color:var(--teal2)}
 .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
 .contact-h{font-family:var(--serif);font-size:3rem;line-height:1.05;letter-spacing:-0.025em;margin-bottom:1.5rem}
-.contact-h em{font-style:italic;color:var(--teal)}
 .contact-links{display:flex;flex-direction:column;gap:8px}
 .clink{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border:1px solid var(--rule);border-radius:var(--r);background:var(--bg2);transition:all .15s;}
 .clink:hover{border-color:var(--teal);background:var(--teal3)}
-.clink-type{font-family:var(--mono);font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink3);margin-bottom:2px}
+.clink-type{font-size:12px;color:var(--ink3);margin-bottom:2px}
 .clink-val{font-size:0.9rem;color:var(--ink)}
 .clink-arr{font-size:18px;color:var(--teal)}
 .contact-sidebar{background:var(--bg2);border:1px solid var(--rule);border-radius:var(--r);padding:2rem}
 .cert-badge{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:2rem;width:100%;}
-.cert-badge-label{font-family:var(--mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink3);}
+.cert-badge-label{font-size:12px;color:var(--ink3);}
 .cert-badge img{width:150px;height:auto;object-fit:contain;transition:transform .15s;}
 .cert-badge:hover img{transform:scale(1.04);}
 footer{border-top:1px solid var(--rule);padding:2rem 3rem;display:flex;justify-content:space-between;align-items:center;max-width:1400px;margin:0 auto}
-footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(--ink3)}
+footer p{font-size:13px;color:var(--ink3)}
 @media(max-width:680px){
   .hero{grid-template-columns:1fr}
   .hero-gallery{height:60vw;grid-template-rows:1fr 1fr}
@@ -184,7 +209,17 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
   .section{padding:4rem 1.5rem}
   .projects-grid{grid-template-columns:1fr}
   .projects-grid-2col{grid-template-columns:1fr}
+  .pcard-wide{grid-template-columns:minmax(0,1fr)}
+  .pcard-wide .pcard-doclinks{grid-template-columns:minmax(0,1fr)}
+  .car-slide{grid-template-columns:minmax(0,1fr)}
+  .car-text{border-left:none;border-top:1px solid var(--rule);padding:2rem 1.5rem}
+  .car-title{font-size:1.6rem}
+  .car-controls{padding:0.75rem 1rem}
   .acc-header{padding:1.25rem 1.5rem}
+}
+@media(max-width:1000px){
+  .car-text{padding:2rem}
+  .car-title{font-size:1.6rem}
 }
 </style>
 </head>
@@ -211,23 +246,9 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
  
 <div class="hero">
   <div class="hero-left">
-    <div class="hero-kicker"><div class="kicker-dot"></div><span>Maker Portfolio</span></div>
-    <h1>Engineer,<br>Maker,<br><em>Student.</em></h1>
-    <p class="hero-desc">From embedded systems, Raspberry Pi alarms, and network security research to laser-cut wood boxes, cardboard boats, sand casting, and embroidered jackets &#8212; I work across every medium a makerspace has to offer.</p>
-    <div class="hero-pills">
-      <span class="pill teal">Raspberry Pi</span>
-      <span class="pill teal">PCB Design</span>
-      <span class="pill teal">Python</span>
-      <span class="pill teal">HUB75 RGB</span>
-      <span class="pill teal">FPGA</span>
-      <span class="pill-break"></span>
-      <span class="pill">3D printing</span>
-      <span class="pill">CAD</span>
-      <span class="pill">Laser cutting</span>
-      <span class="pill">Sheet metal</span>
-      <span class="pill">CNC</span>
-      <span class="pill">Embroidery</span>
-    </div>
+    <div class="hero-kicker"><span>Maker Portfolio</span></div>
+    <h1>Engineer,<br>Maker,<br><span class="hl">Student.</span></h1>
+    <p class="hero-desc">From embedded systems, Raspberry Pi alarms, and network security research to laser-cut wood boxes, cardboard boats, sand casting, and embroidered jackets, I work across every medium a makerspace has to offer.</p>
     <div class="hero-btns">
       <a href="#work" class="btn btn-dark">See projects</a>
       <a href="#contact" class="btn btn-teal">Work with me</a>
@@ -235,7 +256,7 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
       <a href="https://www.linkedin.com/in/anna-noto-042102" target="_blank" class="btn btn-line">LinkedIn</a>
     </div>
   </div>
-<!-- SPLASH GALLERY — replace background-color with background-image:url(...) on each .hg -->
+<!-- SPLASH GALLERY: replace background-color with background-image:url(...) on each .hg -->
   <div class="hero-gallery">
     <div class="hg c1">
       <img src="makerfaire2_2025.jpg" alt="Maker Faire">
@@ -291,10 +312,73 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
 
 <hr class="full-rule">
 
+<section class="section featured" id="featured">
+  <div class="s-head">
+    <span class="s-num">Highlights</span>
+    <h2 class="s-title">Featured <span class="hl">projects</span></h2>
+    <div class="s-line"></div>
+  </div>
+  <div class="carousel" id="carousel" role="region" aria-roledescription="carousel" aria-label="Featured projects">
+    <div class="car-viewport">
+      <div class="car-track">
+      <a class="car-slide" href="#proj-lithography" data-project="proj-lithography">
+        <div class="car-img"><img src="lithography_tool_baseline.jpg" alt="Lithography Queue &amp; Payback Tool dashboard"></div>
+        <div class="car-text">
+          <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-mfg">Manufacturing</span></div>
+          <div>
+            <h3 class="car-title">Lithography Queue &amp; Payback Tool</h3>
+            <p class="pcard-sub">IE 6300 Group Project &middot; Fall 2026</p>
+          </div>
+          <p class="car-desc">A browser-based tool that tests whether buying a sixth stepper or cutting rework actually pays off in a semiconductor fab, using real SMT2020 data. The stepper never pays back; the rework fix does, in 10.7 years.</p>
+          <span class="car-link">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      <a class="car-slide" href="#proj-mind" data-project="proj-mind">
+        <div class="car-img"><img src="D75_9185.JPG" alt="M.I.N.D. LED display board"></div>
+        <div class="car-text">
+          <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-make">Makerspace</span></div>
+          <div>
+            <h3 class="car-title">M.I.N.D. Makerspace Display</h3>
+            <p class="pcard-sub">Senior Design Capstone &middot; 2025&#8211;2026</p>
+          </div>
+          <p class="car-desc">A permanent HUB75 RGB LED board for the University of the Pacific Makerspace that shows live shop hours, tool availability, and the 3D print queue, driven by a Raspberry Pi and a Python data pipeline.</p>
+          <span class="car-link">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      <a class="car-slide" href="#proj-boat" data-project="proj-boat">
+        <div class="car-img"><img src="IMG_8951.jpeg" alt="Boat Regatta Makerspace team"></div>
+        <div class="car-text">
+          <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-make">Makerspace</span></div>
+          <div>
+            <h3 class="car-title">Cardboard Boat Regatta</h3>
+            <p class="pcard-sub">Fabrication &middot; Structural Design &middot; Community</p>
+          </div>
+          <p class="car-desc">A boat built from only cardboard and duct tape, with no chance to water-test it. It flipped at launch, the team adapted mid-event, and it finished all three races.</p>
+          <span class="car-link">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      </div>
+    </div>
+    <div class="car-controls">
+      <div class="car-dots">
+        <button class="car-dot active" type="button" aria-label="Show project 1"></button>
+        <button class="car-dot" type="button" aria-label="Show project 2"></button>
+        <button class="car-dot" type="button" aria-label="Show project 3"></button>
+      </div>
+      <div class="car-arrows">
+        <button class="car-arrow" id="car-prev" type="button" aria-label="Previous project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button class="car-arrow" id="car-next" type="button" aria-label="Next project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="full-rule">
+
  <section class="section" id="work">
   <div class="s-head">
     <span class="s-num">All projects</span>
-    <h2 class="s-title">Engineering <em>&</em> Making</h2>
+    <h2 class="s-title">Engineering &amp; <span class="hl">Making</span></h2>
     <div class="s-line"></div>
   </div>
    
@@ -304,40 +388,73 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
     <div class="acc-item" id="cat-engineering">
       <div class="acc-header" data-target="cat-engineering">
         <div class="acc-header-left">
-          <span class="acc-emoji">&#x2699;&#xFE0F;</span>
+          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".5"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg></span>
           <div>
             <p class="acc-title">Engineering Builds &amp; Prototyping</p>
             <p class="acc-subtitle">Electronics, embedded systems, software, and CAD-driven fabrication</p>
           </div>
         </div>
-        <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">7 projects</span><span class="acc-chevron">&#x25BE;</span></div>
+        <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">7 projects</span><span class="acc-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div>
       </div>
       <div class="acc-body">
         <div class="projects-grid">
- 
+
           <!-- MIND -->
-          <div class="pcard">
-            <div class="pcard-img"><img src="D75_9185.JPG" alt="LED display board"></div>
+          <div class="pcard pcard-wide" id="proj-mind">
             <div>
-              <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-make">Makerspace</span><span class="badge badge-pm">Project Management</span></div>
-              <div class="pcard-top"><div>
-                <p class="pcard-title">M.I.N.D. &#8212; Makerspace &amp; Notification Information Display</p>
-                <p class="pcard-sub">Senior Design Capstone &middot; 2025&#8211;2026</p>
+              <div class="pcard-img" style="aspect-ratio:16/10;"><img src="D75_9185.JPG" alt="LED display board"></div>
+              <div class="pcard-tools">
+                <span class="tool">Raspberry Pi</span><span class="tool">LED Matrix</span><span class="tool">HUB75 RGB</span><span class="tool">Python</span><span class="tool">API</span><span class="tool">GPIO</span><span class="tool">PSpice</span><span class="tool">Power systems</span><span class="tool">Wireless comms</span><span class="tool">Embedded systems</span><span class="tool">Team lead</span>
+              </div>
+            </div>
+            <div>
+              <div>
+                <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-make">Makerspace</span><span class="badge badge-pm">Project Management</span></div>
+                <div class="pcard-top"><div>
+                  <p class="pcard-title">M.I.N.D.: Makerspace &amp; Notification Information Display</p>
+                  <p class="pcard-sub">Senior Design Capstone &middot; 2025&#8211;2026</p>
+                </div></div>
+              </div>
+              <p class="pcard-desc">Permanent large-format HUB75 RGB LED board for the University of the Pacific Makerspace showing real-time shop hours, tool availability, 3D print queue, and upcoming workshops. Driven by a Raspberry Pi with a Python + Google Sheets API data pipeline and offline fallback as well as an optional touchscreen controller.</p>
+              <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
+                <a class="pcard-doclink" href="https://youtu.be/oEXht4vAIck" target="_blank"><span class="pcard-doclink-icon">&#x25B6;</span>Technical design video<span class="pcard-doclink-label">Video</span></a>
+                <a class="pcard-doclink" href="https://docs.google.com/presentation/d/1wEXBcM5jYUTAH2OJZPto2nFZEToRBjfwoNRor5PCfEQ/edit?usp=sharing" target="_blank"><span class="pcard-doclink-icon">&#x25FB;</span>Final presentation slides<span class="pcard-doclink-label">Slides</span></a>
+                <a class="pcard-doclink" href="https://docs.google.com/document/d/1UYhLJOZ5cQYxD0W1Jz5YoA-Ic1TJZ2LdM4WIGZIzOok/edit?usp=sharing" target="_blank"><span class="pcard-doclink-icon">&#x2261;</span>Final Report &amp; User Manual<span class="pcard-doclink-label">DOC</span></a>
+                <a class="pcard-doclink" href="seniordesignposter_projectdayfinal.pdf" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>Project poster<span class="pcard-doclink-label">PDF</span></a>
+                <a class="pcard-doclink" href="https://github.com/annanoto/LED-Display-Kivy-Based-Controller" target="_blank"><span class="pcard-doclink-icon">&#123;&#125;</span>Source code (hardware)<span class="pcard-doclink-label">GitHub</span></a>
+                <a class="pcard-doclink" href="https://github.com/Matthew01156/LED-Matrix-Display" target="_blank"><span class="pcard-doclink-icon">&#123;&#125;</span>Source code (software)<span class="pcard-doclink-label">GitHub</span></a>
+                <a class="pcard-doclink" href="panel_bracket.f3d" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>Panel Bracket<span class="pcard-doclink-label">Autodesk Fusion</span></a>
+                <a class="pcard-doclink" href="https://www.linkedin.com/feed/update/urn:li:activity:7458707107421294592/" target="_blank"><span class="pcard-doclink-icon">&#x2197;</span>LinkedIn Post<span class="pcard-doclink-label">LinkedIn</span></a>
               </div></div>
             </div>
-            <p class="pcard-desc">Permanent large-format HUB75 RGB LED board for the University of the Pacific Makerspace showing real-time shop hours, tool availability, 3D print queue, and upcoming workshops. Driven by a Raspberry Pi with a Python + Google Sheets API data pipeline and offline fallback as well as an optional touchscreen controller.</p>
-            <div class="pcard-tools">
-              <span class="tool">Raspberry Pi</span><span class="tool">LED Matrix</span><span class="tool">HUB75 RGB</span><span class="tool">Python</span><span class="tool">API</span><span class="tool">GPIO</span><span class="tool">PSpice</span><span class="tool">Power systems</span><span class="tool">Wireless comms</span><span class="tool">Embedded systems</span><span class="tool">Team lead</span>
+          </div>
+ 
+          <!-- LITHOGRAPHY QUEUE & PAYBACK TOOL -->
+          <div class="pcard" id="proj-lithography">
+            <div class="pcard-img"><img src="lithography_tool_baseline.jpg" alt="Lithography Queue &amp; Payback Tool showing baseline results" style="object-fit:contain;"></div>
+            <div>
+              <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-mfg">Manufacturing</span></div>
+              <div class="pcard-top"><div>
+                <p class="pcard-title">Lithography Queue &amp; Payback Tool</p>
+                <p class="pcard-sub">IE 6300 Group Project &middot; Fall 2026</p>
+              </div></div>
             </div>
+            <p class="pcard-desc">Built a browser-based decision tool that answers a question plant leadership faces at the lithography step: when wafers need rework and the steppers are already overloaded, is it better to buy another stepper or reduce the rework rate? Using SMT2020 benchmark fab data for a five-stepper tool group, the tool calculates utilization, queue time, and the holding cost of waiting with a G/G/m queueing model and Little's Law, then compares no change, adding a stepper, and cutting rework side by side with live sliders and cost inputs. At the baseline, a sixth stepper cuts queue time 87% but costs more to run than it saves, while cutting rework pays back in 10.7 years. I built the site and presented the demo; teammates developed the queueing model and the cost assumptions. The tool matches the team's hand calculation on all 19 values and passes 27 unit tests. It runs entirely in the browser with no server.</p>
+            <div class="pcard-tools">
+              <span class="tool">JavaScript</span><span class="tool">HTML/CSS</span><span class="tool">Queueing theory</span><span class="tool">Factory physics</span><span class="tool">G/G/m model</span><span class="tool">Little's Law</span><span class="tool">Payback analysis</span><span class="tool">Unit testing</span><span class="tool">GitHub Pages</span>
+            </div>
+            <div class="pcard-media"><p class="pcard-media-title">Screenshots &amp; slides</p><div class="pcard-images">
+              <div class="pcard-thumb"><img src="lithography_tool_scenarios.jpg" alt="Scenarios tab comparing no change, adding a stepper, and cutting rework"></div>
+              <div class="pcard-thumb"><img src="lithography_how_it_works.jpg" alt="How the tool works: data and costs flow through capacity, financial, and scenario modules"></div>
+              <div class="pcard-thumb"><img src="lithography_demo_results.jpg" alt="Demo results: utilization, payback by scenario, and the effect of variability"></div>
+            </div></div>
             <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
-              <a class="pcard-doclink" href="https://youtu.be/oEXht4vAIck" target="_blank"><span class="pcard-doclink-icon">&#x25B6;</span>Technical design video<span class="pcard-doclink-label">Video</span></a>
-              <a class="pcard-doclink" href="https://docs.google.com/presentation/d/1wEXBcM5jYUTAH2OJZPto2nFZEToRBjfwoNRor5PCfEQ/edit?usp=sharing" target="_blank"><span class="pcard-doclink-icon">&#x25FB;</span>Final presentation slides<span class="pcard-doclink-label">Slides</span></a>
-              <a class="pcard-doclink" href="https://docs.google.com/document/d/1UYhLJOZ5cQYxD0W1Jz5YoA-Ic1TJZ2LdM4WIGZIzOok/edit?usp=sharing" target="_blank"><span class="pcard-doclink-icon">&#x2261;</span>Final Report &amp; User Manual<span class="pcard-doclink-label">DOC</span></a>
-              <a class="pcard-doclink" href="seniordesignposter_projectdayfinal.pdf" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>Project poster<span class="pcard-doclink-label">PDF</span></a>
-              <a class="pcard-doclink" href="https://github.com/annanoto/LED-Display-Kivy-Based-Controller" target="_blank"><span class="pcard-doclink-icon">&#123;&#125;</span>Source code &#8212; hardware<span class="pcard-doclink-label">GitHub</span></a>
-              <a class="pcard-doclink" href="https://github.com/Matthew01156/LED-Matrix-Display" target="_blank"><span class="pcard-doclink-icon">&#123;&#125;</span>Source code &#8212; software<span class="pcard-doclink-label">GitHub</span></a>
-              <a class="pcard-doclink" href="panel_bracket.f3d" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>Panel Bracket<span class="pcard-doclink-label">Autodesk Fusion</span></a>
-              <a class="pcard-doclink" href="https://www.linkedin.com/feed/update/urn:li:activity:7458707107421294592/" target="_blank"><span class="pcard-doclink-icon">&#x2197;</span>LinkedIn Post<span class="pcard-doclink-label">LinkedIn</span></a>
+              <a class="pcard-doclink" href="https://annanoto.github.io/LithographyQueueTool/" target="_blank"><span class="pcard-doclink-icon">&#x2197;</span>Live tool<span class="pcard-doclink-label">Link</span></a>
+              <a class="pcard-doclink" href="https://github.com/annanoto/LithographyQueueTool" target="_blank"><span class="pcard-doclink-icon">&#123;&#125;</span>Source code<span class="pcard-doclink-label">GitHub</span></a>
+              <!-- ADD YOUR YOUTUBE LINK: replace YOUR_YOUTUBE_LINK below, then delete the comment markers around this line
+              <a class="pcard-doclink" href="YOUR_YOUTUBE_LINK" target="_blank"><span class="pcard-doclink-icon">&#x25B6;</span>Demo video (5 min)<span class="pcard-doclink-label">Video</span></a>
+              -->
+              <a class="pcard-doclink" href="IE6300_Lithography_Slides.pdf" target="_blank"><span class="pcard-doclink-icon">&#x25FB;</span>Final presentation slides<span class="pcard-doclink-label">PDF</span></a>
             </div></div>
           </div>
  
@@ -351,7 +468,7 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
                 <p class="pcard-sub">Design &amp; Innovation &middot; 2024</p>
               </div></div>
             </div>
-            <p class="pcard-desc">Portable door/window alarm for temporary housing (dorms, Airbnbs, hotels). Raspberry Pi + reed switch detects unauthorized entry and fires an SMS alert. Mounts anywhere with Command strips &#8212; no installation required.</p>
+            <p class="pcard-desc">Portable door/window alarm for temporary housing (dorms, Airbnbs, hotels). Raspberry Pi + reed switch detects unauthorized entry and fires an SMS alert. Mounts anywhere with Command strips and needs no installation.</p>
             <div class="pcard-tools">
               <span class="tool">Raspberry Pi</span><span class="tool">Python</span><span class="tool">Reed switch</span><span class="tool">Breadboard</span><span class="tool">Market research</span><span class="tool">Feasibility analysis</span>
             </div>
@@ -364,29 +481,6 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
             <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
               <a class="pcard-doclink" href="PIES_Poster.pdf" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>Project poster<span class="pcard-doclink-label">PDF</span></a>
               <a class="pcard-doclink" href="main_1.py" target="_blank"><span class="pcard-doclink-icon">&#123;&#125;</span>Source code<span class="pcard-doclink-label">File</span></a>
-            </div></div>
-          </div>
- 
-          <!-- DOOR HANDLE CUP -->
-          <div class="pcard">
-            <div class="pcard-img"><img src="IMG_4695.JPG" alt="Door Handle Cup"></div>
-            <div>
-              <div class="pcard-badges"><span class="badge badge-make">Makerspace</span></div>
-              <div class="pcard-top"><div>
-                <p class="pcard-title">Door Handle Condiment Cup</p>
-                <p class="pcard-sub">3D Printed &middot; CAD &middot; Published on MakerWorld</p>
-              </div></div>
-            </div>
-            <p class="pcard-desc">Designed, modeled, and fabricated a vehicle-mounted condiment holder to address a common usability challenge during travel. Utilized CAD software, rapid prototyping, and iterative design improvements to optimize fit, functionality, and user experience before publishing the final design on MakerWorld.</p>
-            <div class="pcard-tools"><span class="tool">CAD</span><span class="tool">3D printing</span><span class="tool">MakerWorld</span></div>
-            <div class="pcard-media"><p class="pcard-media-title">Photos</p><div class="pcard-images">
-              <div class="pcard-thumb"><img src="IMG_4696.JPG" alt="Top view"></div>
-              <div class="pcard-thumb"><img src="IMG_4697.JPG" alt="Side view"></div>
-              <div class="pcard-thumb"><img src="doorcup_v2.png" alt="CAD view"></div>
-            </div></div>
-            <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
-              <a class="pcard-doclink" href="https://makerworld.com/en/models/2556777-door-handle-cup-for-condiments#profileId-2816516" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>View on MakerWorld<span class="pcard-doclink-label">MakerWorld</span></a>
-              <a class="pcard-doclink" href="doorcup.f3d" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>CAD File<span class="pcard-doclink-label">Autodesk Fusion</span></a>
             </div></div>
           </div>
  
@@ -412,6 +506,29 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
             </div></div>
             <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
               <a class="pcard-doclink" href="sheetmetalstool.dxf" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>DXF file<span class="pcard-doclink-label">File</span></a>
+            </div></div>
+          </div>
+ 
+          <!-- DOOR HANDLE CUP -->
+          <div class="pcard">
+            <div class="pcard-img"><img src="IMG_4695.JPG" alt="Door Handle Cup"></div>
+            <div>
+              <div class="pcard-badges"><span class="badge badge-make">Makerspace</span></div>
+              <div class="pcard-top"><div>
+                <p class="pcard-title">Door Handle Condiment Cup</p>
+                <p class="pcard-sub">3D Printed &middot; CAD &middot; Published on MakerWorld</p>
+              </div></div>
+            </div>
+            <p class="pcard-desc">Designed, modeled, and fabricated a vehicle-mounted condiment holder to address a common usability challenge during travel. Utilized CAD software, rapid prototyping, and iterative design improvements to optimize fit, functionality, and user experience before publishing the final design on MakerWorld.</p>
+            <div class="pcard-tools"><span class="tool">CAD</span><span class="tool">3D printing</span><span class="tool">MakerWorld</span></div>
+            <div class="pcard-media"><p class="pcard-media-title">Photos</p><div class="pcard-images">
+              <div class="pcard-thumb"><img src="IMG_4696.JPG" alt="Top view"></div>
+              <div class="pcard-thumb"><img src="IMG_4697.JPG" alt="Side view"></div>
+              <div class="pcard-thumb"><img src="doorcup_v2.png" alt="CAD view"></div>
+            </div></div>
+            <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
+              <a class="pcard-doclink" href="https://makerworld.com/en/models/2556777-door-handle-cup-for-condiments#profileId-2816516" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>View on MakerWorld<span class="pcard-doclink-label">MakerWorld</span></a>
+              <a class="pcard-doclink" href="doorcup.f3d" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>CAD File<span class="pcard-doclink-label">Autodesk Fusion</span></a>
             </div></div>
           </div>
  
@@ -469,13 +586,13 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
     <div class="acc-item" id="cat-fabrication">
       <div class="acc-header" data-target="cat-fabrication">
         <div class="acc-header-left">
-          <span class="acc-emoji">&#x1F6E0;&#xFE0F;</span>
+          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
           <div>
             <p class="acc-title">Digital Fabrication &amp; Shop Skills</p>
-            <p class="acc-subtitle">Laser cutting, woodshop, and material craft &#8212; knowing the machines and what they can do</p>
+            <p class="acc-subtitle">Laser cutting, woodshop, and material craft: knowing the machines and what they can do</p>
           </div>
         </div>
-        <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">6 projects</span><span class="acc-chevron">&#x25BE;</span></div>
+        <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">6 projects</span><span class="acc-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div>
       </div>
       <div class="acc-body">
         <div class="projects-grid">
@@ -600,13 +717,13 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
     <div class="acc-item" id="cat-textiles">
       <div class="acc-header" data-target="cat-textiles">
         <div class="acc-header-left">
-          <span class="acc-emoji">&#x1F9F5;</span>
+          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg></span>
           <div>
             <p class="acc-title">Textiles, Wearables &amp; Creative Fabrication</p>
             <p class="acc-subtitle">Embroidery, vinyl, and soft goods</p>
           </div>
         </div>
-        <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">3 projects</span><span class="acc-chevron">&#x25BE;</span></div>
+        <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">3 projects</span><span class="acc-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div>
       </div>
       <div class="acc-body">
         <div class="projects-grid">
@@ -678,20 +795,50 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
     <div class="acc-item" id="cat-community">
       <div class="acc-header" data-target="cat-community">
         <div class="acc-header-left">
-          <span class="acc-emoji">&#x1F3A8;</span>
+          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
           <div>
             <p class="acc-title">Design, Communication &amp; Makerspace Community</p>
             <p class="acc-subtitle">Teaching, outreach, and having fun</p>
           </div>
         </div>
-        <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">5 projects</span><span class="acc-chevron">&#x25BE;</span></div>
+        <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">6 projects</span><span class="acc-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div>
       </div>
       <div class="acc-body">
         <!-- ROW 1: 3 cards -->
         <div class="projects-grid">
  
+          <!-- TWELVE NIGHTS UNTIL TAKEOFF -->
+          <div class="pcard pcard-wide" id="proj-twelve-nights">
+            <div>
+              <div class="pcard-img" style="aspect-ratio:16/10;"><img src="twelve_nights_board.jpg" alt="Twelve Nights Until Takeoff game board set up for play"></div>
+              <div class="pcard-media"><p class="pcard-media-title">Photos</p><div class="pcard-images">
+                <div class="pcard-thumb"><img src="twelve_nights_wish_cards.jpg" alt="Wish cards, one for each toy and its route through the workshop"></div>
+                <div class="pcard-thumb"><img src="twelve_nights_reindeer_cards.jpg" alt="Reindeer Companion cards, each with a one-time power"></div>
+                <div class="pcard-thumb"><img src="twelve_nights_pawns_cookies.jpg" alt="3D-printed elf pawns and gingerbread cookies"></div>
+                <div class="pcard-thumb"><img src="twelve_nights_spinner_sleigh.jpg" alt="Candy Cane Spinner and Santa's sleigh"></div>
+              </div></div>
+            </div>
+            <div>
+              <div>
+                <div class="pcard-badges"><span class="badge badge-mfg">Manufacturing</span><span class="badge badge-make">Makerspace</span><span class="badge badge-art">Art &amp; Design</span></div>
+                <div class="pcard-top"><div>
+                  <p class="pcard-title">Twelve Nights Until Takeoff</p>
+                  <p class="pcard-sub">Board Game Design &middot; IE 6300 Bonus Project &middot; Fall 2026</p>
+                </div></div>
+              </div>
+              <p class="pcard-desc">Designed a family-friendly board game for 4 to 6 players that teaches Factory Physics through Santa's Workshop. Each elf races to load every toy on their Wish cards onto the sleigh within 12 nights, while all toys share five workshop stations with random output. Playing it shows why flooding a factory with work backfires (Little's Law), how unpredictable stations build long lines (variability and the VUT equation), why added capacity only helps at the bottleneck, and what a WIP cap does (on Night 6, Santa puts the most overloaded elf on a pull system). Before designing it, I reviewed the Beer Game and Goldratt's dice game to see what a new game could add. I designed the board, elf pawns, cookies, toy tokens, and sleigh in Illustrator and Fusion, drew all of the card art in Procreate, and adapted MakerWorld models for the spinner, toy sacks, and helper elves. The Night Log and scoresheet walk students through a Little's Law check, and the whole game fits a 100-minute class.</p>
+              <div class="pcard-tools">
+                <span class="tool">Game design</span><span class="tool">Factory physics</span><span class="tool">Little's Law</span><span class="tool">Laser cutting</span><span class="tool">3D printing</span><span class="tool">Autodesk Fusion</span><span class="tool">Adobe Illustrator</span><span class="tool">Procreate</span><span class="tool">Canva</span><span class="tool">Bambu Studio</span>
+              </div>
+              <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks" style="grid-template-columns:minmax(0,1fr)">
+                <a class="pcard-doclink" href="Twelve_Nights_Until_Takeoff_Writeup.pdf" target="_blank"><span class="pcard-doclink-icon">&#x2261;</span>Game rules &amp; design write-up<span class="pcard-doclink-label">PDF</span></a>
+                <a class="pcard-doclink" href="Twelve_Nights_Night_Log_and_Scoresheet.pdf" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>Night Log &amp; Elf Scoresheet (printable)<span class="pcard-doclink-label">PDF</span></a>
+              </div></div>
+            </div>
+          </div>
+ 
           <!-- CARDBOARD BOAT -->
-          <div class="pcard">
+          <div class="pcard" id="proj-boat">
             <div class="pcard-img"><img src="IMG_8951.jpeg" alt="Boat Regatta Makerspace Team"></div>
             <div>
               <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-make">Makerspace</span></div>
@@ -700,7 +847,7 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
                 <p class="pcard-sub">Fabrication &middot; Structural Design &middot; Community</p>
               </div></div>
             </div>
-            <p class="pcard-desc">Designed and built a cardboard boat using only cardboard and duct tape, then raced it through three competitions. With no opportunity for water testing before the event, the design relied on structural planning, material intuition, and rapid problem-solving. Created a layered internal grid structure to improve hull strength, fabricated components using both a laser cutter and hand tools, and developed multiple paddle designs from the same limited materials. The boat was designed to support two riders with a significant weight difference, requiring careful consideration of buoyancy, balance, and stability. After flipping immediately upon launch, the team adapted mid-event and completed all three races with the boat still intact — demonstrating the realities of engineering when prototypes meet real-world conditions.</p>
+            <p class="pcard-desc">Designed and built a cardboard boat using only cardboard and duct tape, then raced it through three competitions. With no opportunity for water testing before the event, the design relied on structural planning, material intuition, and rapid problem-solving. Created a layered internal grid structure to improve hull strength, fabricated components using both a laser cutter and hand tools, and developed multiple paddle designs from the same limited materials. The boat was designed to support two riders with a significant weight difference, requiring careful consideration of buoyancy, balance, and stability. After flipping immediately upon launch, the team adapted mid-event and completed all three races with the boat still intact. It was a clear lesson in the realities of engineering when prototypes meet real-world conditions.</p>
             <div class="pcard-tools"><span class="tool">Cardboard fabrication</span><span class="tool">Structural design</span><span class="tool">Waterproofing</span></div>
             <div class="pcard-media"><p class="pcard-media-title">Photos</p><div class="pcard-images">
               <div class="pcard-thumb"><img src="IMG_8775.jpeg" alt="Boat Regatta 1"></div>
@@ -715,7 +862,7 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
             <div>
               <div class="pcard-badges"><span class="badge badge-make">Makerspace</span></div>
               <div class="pcard-top"><div>
-                <p class="pcard-title">Ghost Race Ramp &#8212; Elementary STEAM Day</p>
+                <p class="pcard-title">Ghost Race Ramp: Elementary STEAM Day</p>
                 <p class="pcard-sub">Woodshop &middot; 3D Printing &middot; Outreach</p>
               </div></div>
             </div>
@@ -738,11 +885,11 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
             <div>
               <div class="pcard-badges"><span class="badge badge-make">Makerspace</span><span class="badge badge-art">Art &amp; Design</span></div>
               <div class="pcard-top"><div>
-                <p class="pcard-title">Types of Evidence &#8212; Hands-On Activity</p>
+                <p class="pcard-title">Types of Evidence: Hands-On Activity</p>
                 <p class="pcard-sub">Course Project &middot; Makerspace-Made Materials</p>
               </div></div>
             </div>
-            <p class="pcard-desc">Designed and built all physical materials for a hands-on activity exploring types of legal evidence with emphasis on digital evidence. Materials were fabricated in the makerspace &#8212; the design side of engineering meets the legal concepts from the pre-law program.</p>
+            <p class="pcard-desc">Designed and built all physical materials for a hands-on activity exploring types of legal evidence with emphasis on digital evidence. Materials were fabricated in the makerspace, bringing the design side of engineering together with the legal concepts from the pre-law program.</p>
             <div class="pcard-tools">
               <span class="tool">Makerspace fabrication</span><span class="tool">Legal education</span><span class="tool">Adobe CC</span><span class="tool">Laser engraver</span><span class="tool">3D printing</span><span class="tool">Interactive learning</span>
             </div>
@@ -766,7 +913,7 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
                 <p class="pcard-sub">Event Marketing Lead &middot; 2024</p>
               </div></div>
             </div>
-            <p class="pcard-desc">Led the marketing team for UOP's 2024 Pacific Innovation &amp; Entrepreneurship Summit &#8212; a student-run event where engineering and business students pitch product ideas to faculty and peers. Working with a $135 budget and no social media access, the team designed custom stickers, printed and strategically placed flyers in engineering and business buildings, spray-painted the campus spirit rock outside Khoury Hall, and produced a highlight video compiled from project footage with less than a week's notice. The Makerspace hit near capacity on event day, giving every participating team maximum exposure for their ideas.</p>
+            <p class="pcard-desc">Led the marketing team for UOP's 2024 Pacific Innovation &amp; Entrepreneurship Summit, a student-run event where engineering and business students pitch product ideas to faculty and peers. Working with a $135 budget and no social media access, the team designed custom stickers, printed and strategically placed flyers in engineering and business buildings, spray-painted the campus spirit rock outside Khoury Hall, and produced a highlight video compiled from project footage with less than a week's notice. The Makerspace hit near capacity on event day, giving every participating team maximum exposure for their ideas.</p>
             <div class="pcard-tools">
               <span class="tool">Adobe CC</span><span class="tool">Team lead</span><span class="tool">Budget mgmt</span><span class="tool">Video editing</span><span class="tool">Marketing strategies</span>
             </div>
@@ -790,7 +937,7 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
             <div>
               <div class="pcard-badges"><span class="badge badge-make">Makerspace</span><span class="badge badge-art">Art &amp; Design</span></div>
               <div class="pcard-top"><div>
-                <p class="pcard-title">Fletcher Jones Foundation Makerspace &#8212; Official Logo</p>
+                <p class="pcard-title">Fletcher Jones Foundation Makerspace: Official Logo</p>
                 <p class="pcard-sub">Brand Identity &middot; Adobe Illustrator</p>
               </div></div>
             </div>
@@ -818,13 +965,13 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
 <hr class="full-rule">
  
 <section class="section" id="about">
-  <div class="s-head"><span class="s-num">About</span><h2 class="s-title">Who I <em>am</em></h2><div class="s-line"></div></div>
+  <div class="s-head"><span class="s-num">About</span><h2 class="s-title">Who I <span class="hl">am</span></h2><div class="s-line"></div></div>
   <div class="about-grid">
     <div class="about-left">
-      <p class="about-pull">College, Creativity, and <em>Makerspaces</em> in between.</p>
+      <p class="about-pull">College, Creativity, and Makerspaces in <span class="hl">between.</span></p>
       <div class="about-body">
-        <p>I am currently a graduate student at Northeastern University working towards my M.S. in Advanced and Intelligent Manufacturing. I graduated with a B.S. in Computer Engineering from the University of the Pacific in May 2026. My work spans from embedded firmware and network security on the engineering side, to laser cutting, embroidery, woodworking, and 3D printing on the maker side &#8212; with photography and graphic design running through all of it.</p>
-        <p>I've spent the past few years working at the Fletcher Jones Foundation Makerspace at UOP &#8212; operating the equipment, training students, maintaining certifications, and building my own projects whenever I get a chance. I care about finishing things, documenting them well, and making sure the next person can pick up where I left off or repeat the project on their own.</p>
+        <p>I am currently a graduate student at Northeastern University working towards my M.S. in Advanced and Intelligent Manufacturing. I graduated with a B.S. in Computer Engineering from the University of the Pacific in May 2026. My work spans from embedded firmware and network security on the engineering side, to laser cutting, embroidery, woodworking, and 3D printing on the maker side, with photography and graphic design running through all of it.</p>
+        <p>I've spent the past few years working at the Fletcher Jones Foundation Makerspace at UOP, where I operate the equipment, train students, maintain certifications, and build my own projects whenever I get a chance. I care about finishing things, documenting them well, and making sure the next person can pick up where I left off or repeat the project on their own.</p>
         <p>I'm a Girl Scout Gold Award recipient, an Alumnus Member of Theta Tau, and a volunteer counselor at Camp Oasis for the Crohn's &amp; Colitis Foundation. Whether I'm building something from scratch, working through an engineering problem, or producing media through my own small business, I bring a structured but creative approach to everything I do.</p>
       </div>
       <div style="margin-top:2rem;width:75%;aspect-ratio:1/1;overflow:hidden;border-radius:4px;margin-left:auto;margin-right:auto;">
@@ -833,9 +980,9 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
     </div>
     <div class="about-right">
       <div class="sidebar-block"><p class="sbl">Education</p><ul class="sbl-list">
-        <li>M.S. Advanced and Intelligent Manufacturing &#8212; Northeastern University (Spring 2028)</li>
-        <li>B.S. Computer Engineering &#8212; University of the Pacific (May 2026)</li>
-        <li>Pacific Legal Scholars &#8212; Experiential Honors Pre-Law Program (May 2026)</li>
+        <li>M.S. Advanced and Intelligent Manufacturing, Northeastern University (Spring 2028)</li>
+        <li>B.S. Computer Engineering, University of the Pacific (May 2026)</li>
+        <li>Pacific Legal Scholars, Experiential Honors Pre-Law Program (May 2026)</li>
       </ul></div>
       <div class="sidebar-block"><p class="sbl">Engineering skills</p><ul class="sbl-list">
         <li>Python, C/C++, Java, MATLAB, Haskell, Assembly (MIPS), SystemVerilog, HTML</li>
@@ -875,15 +1022,15 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
 <hr class="full-rule">
  
 <section class="section">
-  <div class="s-head"><span class="s-num">Reviews</span><h2 class="s-title">From <em>teammates</em></h2><div class="s-line"></div></div>
+  <div class="s-head"><span class="s-num">Reviews</span><h2 class="s-title">From <span class="hl">teammates</span></h2><div class="s-line"></div></div>
   <div class="testimonials">
     <div class="tcard">
       <p class="tcard-text">"Anna took the lead on the technical side of our project, particularly with the Raspberry Pi and Python implementation. She has a remarkable ability to break down complex concepts, making sure the entire team understood how everything worked. Her contributions were key to the success of the project."</p>
-      <p class="tcard-author">Faizah Muthana &#8212; AlertMate Teammate</p>
+      <p class="tcard-author">Faizah Muthana, AlertMate Teammate</p>
     </div>
     <div class="tcard">
       <p class="tcard-text">"Anna is an amazing artist who brought creativity and innovation to the team. She designed eye-catching stickers and compiled an engaging video featuring clips of each project. Her communication skills were outstanding &#8212; always clear, responsive, and collaborative."</p>
-      <p class="tcard-author">Colin Schneider &#8212; PIES, Lead Organizer &amp; Makerspace Co-Worker</p>
+      <p class="tcard-author">Colin Schneider, PIES Lead Organizer &amp; Makerspace Co-Worker</p>
     </div>
   </div>
 <div style="width:80%;height:325px;overflow:hidden;position:relative;margin:2rem auto 0;">  
@@ -895,7 +1042,7 @@ footer p{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(
 <section class="section" id="contact">
   <div class="contact-wrap">
     <div>
-      <h2 class="contact-h">Let's build something <em>together.</em></h2>
+      <h2 class="contact-h">Let's build something <span class="hl">together.</span></h2>
       <div class="contact-links">
         <a href="mailto:anoto421@gmail.com" class="clink"><div><p class="clink-type">Email</p><p class="clink-val">anoto421@gmail.com</p></div><span class="clink-arr">&#x2192;</span></a>
         <a href="https://www.linkedin.com/in/anna-noto-042102" target="_blank" class="clink"><div><p class="clink-type">LinkedIn</p><p class="clink-val">anna-noto-042102</p></div><span class="clink-arr">&#x2192;</span></a>
@@ -988,6 +1135,81 @@ document.querySelectorAll('.pcard-img img, .pcard-thumb img').forEach(function(i
     openLightbox(this.src, this.alt, allImgs, index);
   });
 });
+
+// JUMP TO A PROJECT: open its category, scroll to the card, flash it
+function goToProject(id) {
+  var card = document.getElementById(id);
+  if (!card) return;
+  var item = card.closest('.acc-item');
+  document.querySelectorAll('.acc-item').forEach(function(i) { i.classList.remove('open'); });
+  if (item) item.classList.add('open');
+  var navH = document.querySelector('nav').offsetHeight;
+  var top = card.getBoundingClientRect().top + window.scrollY - navH - 16;
+  window.scrollTo({ top: top, behavior: 'smooth' });
+  card.classList.remove('flash');
+  void card.offsetWidth;
+  card.classList.add('flash');
+  setTimeout(function() { card.classList.remove('flash'); }, 2000);
+}
+
+// FEATURED CAROUSEL
+(function() {
+  var car = document.getElementById('carousel');
+  if (!car) return;
+  var track = car.querySelector('.car-track');
+  var slides = Array.from(car.querySelectorAll('.car-slide'));
+  var dots = Array.from(car.querySelectorAll('.car-dot'));
+  var INTERVAL = 6000;
+  var idx = 0, timer = null, hovering = false, kbFocus = false;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) track.style.transition = 'none';
+
+  function show(i) {
+    idx = (i + slides.length) % slides.length;
+    track.style.transform = 'translateX(-' + (idx * 100) + '%)';
+    slides.forEach(function(s, n) {
+      s.setAttribute('aria-hidden', n !== idx ? 'true' : 'false');
+      s.tabIndex = n === idx ? 0 : -1;
+    });
+    dots.forEach(function(d, n) {
+      d.classList.toggle('active', n === idx);
+      if (n === idx) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+    });
+  }
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  // (Re)start the automatic advance. It only pauses while the mouse is over the
+  // carousel or a keyboard user has focus inside it, so a slide can't change
+  // out from under someone who is about to click it.
+  function sync() {
+    stop();
+    if (!hovering && !kbFocus) timer = setInterval(function() { show(idx + 1); }, INTERVAL);
+  }
+  // Manual moves change the slide and restart the countdown; they never turn autoplay off.
+  function userMove(i) { show(i); sync(); }
+
+  document.getElementById('car-prev').addEventListener('click', function() { userMove(idx - 1); });
+  document.getElementById('car-next').addEventListener('click', function() { userMove(idx + 1); });
+  dots.forEach(function(d, n) { d.addEventListener('click', function() { userMove(n); }); });
+  slides.forEach(function(s) {
+    s.addEventListener('click', function(e) { e.preventDefault(); goToProject(s.dataset.project); });
+  });
+
+  car.addEventListener('pointerenter', function(e) { if (e.pointerType === 'mouse') { hovering = true; sync(); } });
+  car.addEventListener('pointerleave', function(e) { if (e.pointerType === 'mouse') { hovering = false; sync(); } });
+  car.addEventListener('focusin', function(e) { if (e.target.matches(':focus-visible')) { kbFocus = true; sync(); } });
+  car.addEventListener('focusout', function() { kbFocus = false; sync(); });
+
+  var x0 = null;
+  car.addEventListener('touchstart', function(e) { x0 = e.touches[0].clientX; stop(); }, { passive: true });
+  car.addEventListener('touchend', function(e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) > 50) userMove(idx + (dx < 0 ? 1 : -1)); else sync();
+  });
+
+  show(0);
+  sync();
+})();
 </script>
 </body>
 </html>
