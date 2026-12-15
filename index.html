@@ -47,6 +47,25 @@ nav{position:sticky;top:0;z-index:200;background:rgba(244,241,234,0.95);backdrop
 .btn-line:hover{border-color:var(--ink2)}
 .btn-teal{background:var(--teal);color:var(--bg);border-color:var(--teal)}
 .btn-teal:hover{background:var(--ink);border-color:var(--ink)}
+/* RESUME BAR */
+.resume-bar{margin-top:1.5rem;width:100%;max-width:540px;border:1px solid var(--rule);border-radius:var(--r);background:var(--bg2);overflow:hidden}
+.resume-bar summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 16px;cursor:pointer;user-select:none;transition:background .15s}
+.resume-bar summary::-webkit-details-marker{display:none}
+.resume-bar summary:hover{background:var(--bg3)}
+.resume-bar summary:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.resume-ico{display:flex;color:var(--teal);flex-shrink:0}
+.resume-ico svg{width:22px;height:22px}
+.resume-label{flex:1;font-size:14px;font-weight:500;color:var(--ink);line-height:1.3}
+.resume-sub{display:block;font-size:12.5px;font-weight:300;color:var(--ink3)}
+.resume-chev{display:flex;color:var(--ink);transition:transform .25s;flex-shrink:0}
+.resume-chev svg{width:18px;height:18px}
+.resume-bar[open] .resume-chev{transform:rotate(180deg)}
+.resume-bar[open] summary{border-bottom:1px solid var(--rule);background:var(--bg3)}
+.resume-panel{padding:12px;background:var(--bg)}
+.resume-actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.resume-actions .btn{padding:7px 14px;font-size:13px}
+.resume-frame{display:block;width:100%;height:min(72vh,720px);border:1px solid var(--rule);border-radius:2px;background:#fff}
+@media(min-width:681px){.hero-gallery{position:sticky;top:58px;align-self:start}}
 /* HERO GALLERY */
 .hero-gallery{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr 1fr 1fr;height:calc(100vh - 58px);gap:3px;background:var(--rule);}
 .hg{background:var(--bg3);overflow:hidden;position:relative;cursor:pointer}
@@ -91,7 +110,10 @@ nav{position:sticky;top:0;z-index:200;background:rgba(244,241,234,0.95);backdrop
 .acc-item.open .acc-body{display:block}
 /* CARDS */
 .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--rule);}
-.projects-grid-2col{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--rule);}
+.projects-grid-eng{grid-template-columns:repeat(6,minmax(0,1fr))}
+.projects-grid-eng>.pcard{grid-column:span 2}
+.projects-grid-eng>.pcard-half{grid-column:span 3}
+.pcard-half .pcard-doclinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .pcard{background:var(--bg);padding:2rem;display:flex;flex-direction:column;gap:1rem;transition:background .2s;cursor:default;}
 .pcard:hover{background:#f0ece2}
 .pcard-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 3rem;align-items:start}
@@ -200,15 +222,15 @@ footer p{font-size:13px;color:var(--ink3)}
   .hero-gallery{height:60vw;grid-template-rows:1fr 1fr}
   .about-grid,.contact-wrap,.testimonials{grid-template-columns:1fr}
   .about-left{border-right:none;border-bottom:1px solid var(--rule)}
-  .projects-grid-2col{grid-template-columns:1fr}
 }
 @media(max-width:700px){
   nav{padding:0 1.5rem}
   .nav-links{display:none}
   .hero-left{padding:3rem 1.5rem}
   .section{padding:4rem 1.5rem}
-  .projects-grid{grid-template-columns:1fr}
-  .projects-grid-2col{grid-template-columns:1fr}
+  .projects-grid,.projects-grid-eng{grid-template-columns:1fr}
+  .projects-grid-eng>.pcard,.projects-grid-eng>.pcard-half{grid-column:auto}
+  .pcard-half .pcard-doclinks{grid-template-columns:minmax(0,1fr)}
   .pcard-wide{grid-template-columns:minmax(0,1fr)}
   .pcard-wide .pcard-doclinks{grid-template-columns:minmax(0,1fr)}
   .car-slide{grid-template-columns:minmax(0,1fr)}
@@ -255,6 +277,20 @@ footer p{font-size:13px;color:var(--ink3)}
       <a href="https://github.com/annanoto" target="_blank" class="btn btn-line">GitHub</a>
       <a href="https://www.linkedin.com/in/anna-noto-042102" target="_blank" class="btn btn-line">LinkedIn</a>
     </div>
+    <details class="resume-bar" id="resume-bar">
+      <summary>
+        <span class="resume-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+        <span class="resume-label">Resume<span class="resume-sub">Read it here, no download needed</span></span>
+        <span class="resume-chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+      </summary>
+      <div class="resume-panel">
+        <div class="resume-actions">
+          <a class="btn btn-line" href="Anna_Noto_Resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
+          <a class="btn btn-line" href="Anna_Noto_Resume.pdf" download>Download PDF</a>
+        </div>
+        <iframe class="resume-frame" data-src="Anna_Noto_Resume.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH" title="Anna Noto resume (PDF)"></iframe>
+      </div>
+    </details>
   </div>
 <!-- SPLASH GALLERY: replace background-color with background-image:url(...) on each .hg -->
   <div class="hero-gallery">
@@ -397,26 +433,23 @@ footer p{font-size:13px;color:var(--ink3)}
         <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">8 projects</span><span class="acc-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div>
       </div>
       <div class="acc-body">
-        <div class="projects-grid">
+        <div class="projects-grid projects-grid-eng">
 
           <!-- MIND -->
-          <div class="pcard pcard-wide" id="proj-mind">
+          <div class="pcard pcard-half" id="proj-mind">
+            <div class="pcard-img" style="aspect-ratio:16/10;"><img src="D75_9185.JPG" alt="LED display board"></div>
             <div>
-              <div class="pcard-img" style="aspect-ratio:16/10;"><img src="D75_9185.JPG" alt="LED display board"></div>
-              <div class="pcard-tools">
+              <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-make">Makerspace</span><span class="badge badge-pm">Project Management</span></div>
+              <div class="pcard-top"><div>
+                <p class="pcard-title">M.I.N.D.: Makerspace &amp; Notification Information Display</p>
+                <p class="pcard-sub">Senior Design Capstone &middot; 2025&#8211;2026</p>
+              </div></div>
+            </div>
+            <p class="pcard-desc">Permanent large-format HUB75 RGB LED board for the University of the Pacific Makerspace showing real-time shop hours, tool availability, 3D print queue, and upcoming workshops. Driven by a Raspberry Pi with a Python + Google Sheets API data pipeline and offline fallback as well as an optional touchscreen controller.</p>
+            <div class="pcard-tools">
                 <span class="tool">Raspberry Pi</span><span class="tool">LED Matrix</span><span class="tool">HUB75 RGB</span><span class="tool">Python</span><span class="tool">API</span><span class="tool">GPIO</span><span class="tool">PSpice</span><span class="tool">Power systems</span><span class="tool">Wireless comms</span><span class="tool">Embedded systems</span><span class="tool">Team lead</span>
               </div>
-            </div>
-            <div>
-              <div>
-                <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-make">Makerspace</span><span class="badge badge-pm">Project Management</span></div>
-                <div class="pcard-top"><div>
-                  <p class="pcard-title">M.I.N.D.: Makerspace &amp; Notification Information Display</p>
-                  <p class="pcard-sub">Senior Design Capstone &middot; 2025&#8211;2026</p>
-                </div></div>
-              </div>
-              <p class="pcard-desc">Permanent large-format HUB75 RGB LED board for the University of the Pacific Makerspace showing real-time shop hours, tool availability, 3D print queue, and upcoming workshops. Driven by a Raspberry Pi with a Python + Google Sheets API data pipeline and offline fallback as well as an optional touchscreen controller.</p>
-              <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
+            <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
                 <a class="pcard-doclink" href="https://youtu.be/oEXht4vAIck" target="_blank"><span class="pcard-doclink-icon">&#x25B6;</span>Technical design video<span class="pcard-doclink-label">Video</span></a>
                 <a class="pcard-doclink" href="https://docs.google.com/presentation/d/1wEXBcM5jYUTAH2OJZPto2nFZEToRBjfwoNRor5PCfEQ/edit?usp=sharing" target="_blank"><span class="pcard-doclink-icon">&#x25FB;</span>Final presentation slides<span class="pcard-doclink-label">Slides</span></a>
                 <a class="pcard-doclink" href="https://docs.google.com/document/d/1UYhLJOZ5cQYxD0W1Jz5YoA-Ic1TJZ2LdM4WIGZIzOok/edit?usp=sharing" target="_blank"><span class="pcard-doclink-icon">&#x2261;</span>Final Report &amp; User Manual<span class="pcard-doclink-label">DOC</span></a>
@@ -426,11 +459,10 @@ footer p{font-size:13px;color:var(--ink3)}
                 <a class="pcard-doclink" href="panel_bracket.f3d" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>Panel Bracket<span class="pcard-doclink-label">Autodesk Fusion</span></a>
                 <a class="pcard-doclink" href="https://www.linkedin.com/feed/update/urn:li:activity:7458707107421294592/" target="_blank"><span class="pcard-doclink-icon">&#x2197;</span>LinkedIn Post<span class="pcard-doclink-label">LinkedIn</span></a>
               </div></div>
-            </div>
           </div>
  
           <!-- LITHOGRAPHY QUEUE & PAYBACK TOOL -->
-          <div class="pcard" id="proj-lithography">
+          <div class="pcard pcard-half" id="proj-lithography">
             <div class="pcard-img"><img src="Screenshot%202026-12-13%20224723.png" alt="Lithography Queue &amp; Payback Tool dashboard" style="object-fit:contain;"></div>
             <div>
               <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-mfg">Manufacturing</span></div>
@@ -439,7 +471,7 @@ footer p{font-size:13px;color:var(--ink3)}
                 <p class="pcard-sub">IE 6300 Group Project &middot; Fall 2026</p>
               </div></div>
             </div>
-            <p class="pcard-desc">Built a browser-based decision tool that answers a question plant leadership faces at the lithography step: when wafers need rework and the steppers are already overloaded, is it better to buy another stepper or reduce the rework rate? Using SMT2020 benchmark fab data for a five-stepper tool group, the tool calculates utilization, queue time, and the holding cost of waiting with a G/G/m queueing model and Little's Law, then compares no change, adding a stepper, and cutting rework side by side with live sliders and cost inputs. At the baseline, a sixth stepper cuts queue time 87% but costs more to run than it saves, while cutting rework pays back in 10.7 years. I built the site and presented the demo; teammates developed the queueing model and the cost assumptions. The tool matches the team's hand calculation on all 19 values and passes 27 unit tests. It runs entirely in the browser with no server.</p>
+            <p class="pcard-desc">A browser-based tool that tests whether buying a sixth stepper or cutting rework pays off in a semiconductor fab, using SMT2020 benchmark data. The stepper never pays back; the rework fix does, in 10.7 years. I built the site and presented the demo; teammates built the queueing model and cost assumptions.</p>
             <div class="pcard-tools">
               <span class="tool">JavaScript</span><span class="tool">HTML/CSS</span><span class="tool">Queueing theory</span><span class="tool">Factory physics</span><span class="tool">G/G/m model</span><span class="tool">Little's Law</span><span class="tool">Payback analysis</span><span class="tool">Unit testing</span><span class="tool">GitHub Pages</span>
             </div> 
@@ -577,32 +609,28 @@ footer p{font-size:13px;color:var(--ink3)}
           </div>
  
           <!-- DC GEARMOTOR MODELING & CONTROL (ME 5245) -->
-          <div class="pcard pcard-wide" id="proj-mechatronics">
+          <div class="pcard" id="proj-mechatronics">
+            <div class="pcard-img"><img src="mechatronics_hardware.jpg" alt="The motor control hardware: an Arduino, breadboard, H-bridge, potentiometer, and battery pack"></div>
             <div>
-              <div class="pcard-img"><img src="mechatronics_hardware.jpg" alt="The motor control hardware: an Arduino, breadboard, H-bridge, potentiometer, and battery pack"></div>
-              <div class="pcard-media"><p class="pcard-media-title">Results &amp; plots</p><div class="pcard-images">
+              <div class="pcard-badges"><span class="badge badge-eng">Engineering</span></div>
+              <div class="pcard-top"><div>
+                <p class="pcard-title">DC Gearmotor Modeling &amp; Control</p>
+                <p class="pcard-sub">ME 5245 Mechatronics &middot; Fall 2026 &middot; Team of 2</p>
+              </div></div>
+            </div>
+            <p class="pcard-desc">Modeled, tested, and controlled a DC gearmotor with an Arduino, H-bridge, and Simulink/Simscape. I calibrated the simulation against hardware tests, cutting the error from 0.427 rad to 0.033 rad, and we built a PID controller that cut friction-caused error by up to 16x.</p>
+            <div class="pcard-tools">
+                <span class="tool">Arduino</span><span class="tool">Simulink</span><span class="tool">Simscape</span><span class="tool">MATLAB</span><span class="tool">PID control</span><span class="tool">PWM</span><span class="tool">H-bridge</span><span class="tool">Encoder</span><span class="tool">System identification</span><span class="tool">FFT &amp; filtering</span>
+              </div>
+            <div class="pcard-media"><p class="pcard-media-title">Results &amp; plots</p><div class="pcard-images">
                 <div class="pcard-thumb"><img src="mechatronics_sim_vs_hardware.jpg" alt="Hardware vs. Simscape speed response at 20%, 60%, and 100% duty cycle"></div>
                 <div class="pcard-thumb"><img src="mechatronics_step_test.jpg" alt="Position step test: hardware vs. calibrated Simscape model, with the difference between them"></div>
                 <div class="pcard-thumb"><img src="mechatronics_fft_filter.jpg" alt="FFT of measured speed before and after low-pass filtering"></div>
                 <div class="pcard-thumb"><img src="mechatronics_pid_step.jpg" alt="PID position step test running on the hardware"></div>
               </div></div>
-            </div>
-            <div>
-              <div>
-                <div class="pcard-badges"><span class="badge badge-eng">Engineering</span></div>
-                <div class="pcard-top"><div>
-                  <p class="pcard-title">DC Gearmotor Modeling &amp; Control</p>
-                  <p class="pcard-sub">ME 5245 Mechatronics &middot; Fall 2026 &middot; Team of 2</p>
-                </div></div>
-              </div>
-              <p class="pcard-desc">Modeled, tested, and controlled a DC gearmotor with an encoder and potentiometer, using an Arduino, an H-bridge, and Simulink and Simscape, for ME 5245 (Mechatronics) with a partner, Ryan Matheson. In Part B we ran open-loop hardware step tests at several duty cycles to measure the motor's DC gain (0.73 rad/s per volt) and time constant (0.096 s), then compared them with a Simscape model that turned out to run about twice as fast. In Part C, I calibrated that model against the hardware, which cut the RMS gap between simulated and measured step responses from 0.427 rad to 0.033 rad, and designed a proportional position controller that tracked the potentiometer in both directions. For the bonus, we analyzed encoder noise with FFTs, built a low-pass filter that reduced speed ripple by 17 to 25 dB, and designed a PID controller in simulation that met every step-response target. Run on the hardware without retuning, it cut the steady-state error caused by friction by up to 16 times.</p>
-              <div class="pcard-tools">
-                <span class="tool">Arduino</span><span class="tool">Simulink</span><span class="tool">Simscape</span><span class="tool">MATLAB</span><span class="tool">PID control</span><span class="tool">PWM</span><span class="tool">H-bridge</span><span class="tool">Encoder</span><span class="tool">System identification</span><span class="tool">FFT &amp; filtering</span>
-              </div>
-              <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks" style="grid-template-columns:minmax(0,1fr)">
+            <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
                 <a class="pcard-doclink" href="ME5245_Mechatronics_Project_Report.pdf" target="_blank"><span class="pcard-doclink-icon">&#x2261;</span>Full project report (Parts A to C and bonus)<span class="pcard-doclink-label">PDF</span></a>
               </div></div>
-            </div>
           </div>
  
         </div>
@@ -831,38 +859,34 @@ footer p{font-size:13px;color:var(--ink3)}
         <div style="display:flex;align-items:center;gap:1rem"><span class="acc-count">6 projects</span><span class="acc-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div>
       </div>
       <div class="acc-body">
-        <!-- ROW 1: 3 cards -->
+        <!-- 6 cards: 2 rows of 3 -->
         <div class="projects-grid">
  
-          <!-- TWELVE NIGHTS UNTIL TAKEOFF -->
-          <div class="pcard pcard-wide" id="proj-twelve-nights">
+          <!-- TWELVE NIGHTS UNTIL TAKEOFF (Factory Physics game) -->
+          <div class="pcard" id="proj-twelve-nights">
+            <div class="pcard-img"><img src="Screenshot%202026-11-26%20230255.png" alt="The Twelve Nights Until Takeoff game board" style="object-fit:contain;"></div>
             <div>
-              <div class="pcard-img" style="aspect-ratio:16/10;"><img src="Screenshot%202026-11-26%20230255.png" alt="The Twelve Nights Until Takeoff game board"></div>
-              <div class="pcard-media"><p class="pcard-media-title">Photos</p><div class="pcard-images">
+              <div class="pcard-badges"><span class="badge badge-mfg">Manufacturing</span><span class="badge badge-make">Makerspace</span><span class="badge badge-art">Art &amp; Design</span></div>
+              <div class="pcard-top"><div>
+                <p class="pcard-title">Twelve Nights Until Takeoff</p>
+                <p class="pcard-sub">Board Game Design &middot; IE 6300 Bonus Project &middot; Fall 2026</p>
+              </div></div>
+            </div>
+            <p class="pcard-desc">Designed a family-friendly board game for 4 to 6 players that teaches Factory Physics through Santa's Workshop. Each elf races to load every toy on their Wish cards onto the sleigh within 12 nights, while all toys share five workshop stations with random output. Playing it shows why flooding a factory with work backfires (Little's Law), how unpredictable stations build long lines (variability and the VUT equation), why added capacity only helps at the bottleneck, and what a WIP cap does (on Night 6, Santa puts the most overloaded elf on a pull system). Before designing it, I reviewed the Beer Game and Goldratt's dice game to see what a new game could add. I designed the board, elf pawns, cookies, toy tokens, and sleigh in Illustrator and Fusion, drew all of the card art in Procreate, and adapted MakerWorld models for the spinner, toy sacks, and helper elves. The Night Log and scoresheet walk students through a Little's Law check, and the whole game fits a 100-minute class.</p>
+            <div class="pcard-tools">
+                <span class="tool">Game design</span><span class="tool">Factory physics</span><span class="tool">Little's Law</span><span class="tool">Laser cutting</span><span class="tool">3D printing</span><span class="tool">Autodesk Fusion</span><span class="tool">Adobe Illustrator</span><span class="tool">Procreate</span><span class="tool">Canva</span><span class="tool">Bambu Studio</span>
+              </div>
+            <div class="pcard-media"><p class="pcard-media-title">Photos</p><div class="pcard-images">
                 <div class="pcard-thumb"><img src="Screenshot%202026-12-13%20223434.png" alt="Wish cards, one for each toy and its route through the workshop"></div>
                 <div class="pcard-thumb"><img src="Screenshot%202026-12-13%20223447.png" alt="Reindeer Companion cards, each with a one-time power"></div>
                 <div class="pcard-thumb"><img src="Screenshot%202026-11-27%20210009.png" alt="Candy Cane Spinner"></div>
               </div></div>
-            </div>
-            <div>
-              <div>
-                <div class="pcard-badges"><span class="badge badge-mfg">Manufacturing</span><span class="badge badge-make">Makerspace</span><span class="badge badge-art">Art &amp; Design</span></div>
-                <div class="pcard-top"><div>
-                  <p class="pcard-title">Twelve Nights Until Takeoff</p>
-                  <p class="pcard-sub">Board Game Design &middot; IE 6300 Bonus Project &middot; Fall 2026</p>
-                </div></div>
-              </div>
-              <p class="pcard-desc">Designed a family-friendly board game for 4 to 6 players that teaches Factory Physics through Santa's Workshop. Each elf races to load every toy on their Wish cards onto the sleigh within 12 nights, while all toys share five workshop stations with random output. Playing it shows why flooding a factory with work backfires (Little's Law), how unpredictable stations build long lines (variability and the VUT equation), why added capacity only helps at the bottleneck, and what a WIP cap does (on Night 6, Santa puts the most overloaded elf on a pull system). Before designing it, I reviewed the Beer Game and Goldratt's dice game to see what a new game could add. I designed the board, elf pawns, cookies, toy tokens, and sleigh in Illustrator and Fusion, drew all of the card art in Procreate, and adapted MakerWorld models for the spinner, toy sacks, and helper elves. The Night Log and scoresheet walk students through a Little's Law check, and the whole game fits a 100-minute class.</p>
-              <div class="pcard-tools">
-                <span class="tool">Game design</span><span class="tool">Factory physics</span><span class="tool">Little's Law</span><span class="tool">Laser cutting</span><span class="tool">3D printing</span><span class="tool">Autodesk Fusion</span><span class="tool">Adobe Illustrator</span><span class="tool">Procreate</span><span class="tool">Canva</span><span class="tool">Bambu Studio</span>
-              </div>
-              <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks" style="grid-template-columns:minmax(0,1fr)">
+            <div class="pcard-media"><p class="pcard-media-title">Documents &amp; links</p><div class="pcard-doclinks">
                 <a class="pcard-doclink" href="Copy%20of%20Twelve%20Nights%20Until%20Takeoff_%20a%20game%20that%20teaches%20Factory%20Physics-compressed.pdf" target="_blank"><span class="pcard-doclink-icon">&#x2261;</span>Game rules &amp; design write-up<span class="pcard-doclink-label">PDF</span></a>
                 <a class="pcard-doclink" href="NightLog_and_Scoresheet.pdf" target="_blank"><span class="pcard-doclink-icon">&#x229E;</span>Night Log &amp; Elf Scoresheet (printable)<span class="pcard-doclink-label">PDF</span></a>
               </div></div>
-            </div>
           </div>
- 
+
           <!-- CARDBOARD BOAT -->
           <div class="pcard" id="proj-boat">
             <div class="pcard-img"><img src="IMG_8951.jpeg" alt="Boat Regatta Makerspace Team"></div>
@@ -925,13 +949,10 @@ footer p{font-size:13px;color:var(--ink3)}
             </div></div>
           </div>
  
-        </div>
-        <!-- ROW 2: 2 cards at same total width -->
-        <div class="projects-grid-2col">
  
           <!-- PIES -->
           <div class="pcard">
-            <div class="pcard-img" style="aspect-ratio:16/9;"><img src="IMG_0585.PNG" alt="Custom PIES 2024 Banner" style="object-fit:contain;object-position:center center;background:var(--bg3);"></div>
+            <div class="pcard-img"><img src="IMG_0585.PNG" alt="Custom PIES 2024 Banner" style="object-fit:contain;object-position:center center;background:var(--bg3);"></div>
             <div>
               <div class="pcard-badges"><span class="badge badge-eng">Engineering</span><span class="badge badge-art">Art &amp; Design</span><span class="badge badge-pm">Project Management</span></div>
               <div class="pcard-top"><div>
@@ -957,7 +978,7 @@ footer p{font-size:13px;color:var(--ink3)}
  
           <!-- MAKERSPACE LOGO -->
           <div class="pcard">
-            <div class="pcard-img" style="aspect-ratio:16/9;background:var(--bg3);">
+            <div class="pcard-img">
               <img src="MSLogo.png" style="object-fit:contain;object-position:center center;">
             </div>
             <div>
@@ -1161,6 +1182,16 @@ document.querySelectorAll('.pcard-img img, .pcard-thumb img').forEach(function(i
     openLightbox(this.src, this.alt, allImgs, index);
   });
 });
+
+// RESUME BAR: load the PDF only when the bar is first opened
+(function() {
+  var rb = document.getElementById('resume-bar');
+  if (!rb) return;
+  rb.addEventListener('toggle', function() {
+    var f = rb.querySelector('.resume-frame');
+    if (rb.open && f && !f.getAttribute('src')) f.setAttribute('src', f.dataset.src);
+  });
+})();
 
 // JUMP TO A PROJECT: open its category, scroll to the card, flash it
 function goToProject(id) {
